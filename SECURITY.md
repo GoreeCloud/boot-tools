@@ -1,0 +1,3 @@
+# Security
+
+This foundation only reads a built-in catalog. Future recovery images must fail closed, mount targets read-only by default, revalidate immutable device identity and require explicit local consent for writes. Use signed and verified images, least privilege, reproducible builds, a private redacted journal, and tests for stale plans and interruption. No live target, remote destructive operation, credential bypass or firmware flashing is implemented. Report vulnerabilities privately via [GoreeCloud Support](https://github.com/GoreeCloud/support/security/advisories/new) (GitHub account required); identify the affected product and version. Do not post secrets or diagnostic dumps publicly.

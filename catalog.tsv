@@ -1,0 +1,20 @@
+rescue	BootTool Rescue	A safe path back.	Unified recovery workspace	SystemRescue
+partition	BootTool Partition	Partition with precision.	Inspect and manage partition tables	GParted Live
+clone	BootTool Clone	Copy with confidence.	Disk and partition cloning	Clonezilla
+image	BootTool Image	Capture. Verify. Restore.	Disk images and restoration	Rescuezilla
+memory-test	BootTool Memory Test	Know your memory.	Standalone RAM diagnostics	Memtest86+
+disk-health	BootTool Disk Health	See the health of storage.	Storage health and SMART diagnostics	smartmontools
+recover	BootTool Recover	Find what remains.	Authorized lost-file and partition recovery	TestDisk
+wipe	BootTool Wipe	Erase with evidence.	Verified authorized storage sanitization	ShredOS
+boot-repair	BootTool Boot Repair	Get booting again.	Boot configuration inspection and repair	Boot-Repair
+hardware-test	BootTool Hardware Test	Test what powers you.	Hardware diagnostics	Ultimate Boot CD
+firmware	BootTool Firmware	Update with safeguards.	Supported firmware update workflows	fwupd
+security-scan	BootTool Security Scan	Inspect before trusting.	Offline integrity and malware scanning	ClamAV
+network-test	BootTool Network Test	Trace the connection.	Network diagnostics	SystemRescue
+file-manager	BootTool File Manager	Reach your files.	Offline file access and transfer	Midnight Commander
+benchmark	BootTool Benchmark	Measure what matters.	Bounded hardware benchmarks	Phoronix Test Suite
+backup-rescue	BootTool Backup Rescue	Protect the way back.	Emergency backup and restore	Rescuezilla
+storage-repair	BootTool Storage Repair	Repair with care.	Filesystem inspection and supported repairs	SystemRescue
+hardware-inventory	BootTool Hardware Inventory	Know your machine.	Hardware inventory and reports	lshw
+migration	BootTool Migration	Move without surprises.	Compatible disk and OS migration	Clonezilla
+installer	BootTool Installer	Install with clarity.	Guided supported OS installation	Calamares

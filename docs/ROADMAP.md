@@ -1,0 +1,3 @@
+# Roadmap
+
+1. Foundation: catalog, governance, dependency qualification, native runtime architecture. 2. Read-only inventory, disk health and network diagnostics in disposable VM images. 3. Build signed UEFI and BIOS live image prototypes; evaluate ARM64 separately. 4. Image/clone/partition planning, then separately qualified write engine. 5. Recovery, memory, firmware, security, wipe, migration and installer with per-tool safety gates. 6. Independent builds, integration and release qualification. No release, date promise or deployment authorization. Codi migration at verified Candidate; interim Rust only for catalog foundation.

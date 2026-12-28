@@ -1,0 +1,3 @@
+# Architecture
+
+Single catalog and versioned capability contracts. Future runtime: qualified Linux kernel/drivers, standalone UEFI for specific tools, read-only discovery, narrow privileged broker, immutable operation plans, explicit local consent, exclusive device lock, identity recheck, flush/verify and interruption journal. Raw destruction cannot be rolled back. Use Codi once Candidate; retain qualified UI frameworks and evaluate upstream licenses independently. Build and exercise disposable QEMU images first. Boot media creation remains in GoreeCloud/boot. Current host catalog has no privilege or network requirement.

@@ -1,0 +1,3 @@
+# Integrations
+
+Planned and unqualified: GoreeCloud UI (design/accessibility), Mesh (scoped read-only discovery), Identity (optional connected sign-in only), Open Sync (opt-in non-sensitive profiles, never approvals), Wardveil (integrity), GoreeShield (privacy/consent), AI (optional local-first diagnostics), Notify (optional notifications). GoreeCloud Boot consumes signed image manifests; Backup and Server OS use versioned recovery/installer contracts. UCLI reusable CLI/API/MCP/TUI capabilities only after qualification. Offline core never depends on these services. No embedded endpoints or credentials; no network write interface. Current catalog is independent of all services.

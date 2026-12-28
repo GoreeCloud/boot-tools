@@ -1,0 +1,3 @@
+# Contributor and agent scope
+
+All standalone utilities use the exact BootTool prefix; catalog identifiers are stable and unique. Read current docs, inspect ownership, test and self-review exact revisions. Do not access real disks, firmware, credentials, private endpoints or recovery data in tests. Use disposable virtual disks and explicit local authorization for future mutations. No remote destructive commands, automatic writes, secret uploads or unsigned release claims. Pull requests only after bootstrap; preserve licenses, notices and exact test evidence. Security reports go through GoreeCloud Support. Update all six mandatory docs when appropriate.

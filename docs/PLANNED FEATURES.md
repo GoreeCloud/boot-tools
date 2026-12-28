@@ -1,0 +1,3 @@
+# Planned features
+
+See catalog.tsv for the 20 separately named utilities. Deliver shared read-only discovery, live image builder, diagnostics, storage planning, recovery, and individually gated mutations. Signature: Recovery Preview; advanced: sandboxed Rescue Lab; intelligent: deterministic diagnostic ranking; AI: optional local read-only diagnostic explanation with non-AI continuity. All are planned. No system-disk modification without local authorization; no remote destructive operations. Each graphical tool requires approved design, accessible setup, support, settings, four icon variants, unique motion/reduced motion and offline states.
